@@ -74,4 +74,4 @@ Working with an experienced elevator contractor helps property owners select sui
 For elevator installation, maintenance, repair and modernization services across the UAE, contact Karsar Elevators & Escalators LLC.
 **Contact Karsar Elevators & Escalators LLC**
 * Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
-* Phone: [+971 55 946 0194](tel:+971 55 946 0194)
+* Phone: +971 55 946 0194
